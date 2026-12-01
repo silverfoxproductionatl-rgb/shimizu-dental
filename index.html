@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>清水デンタル｜アトランタの日本語対応歯科 Shimizu Dental</title>
+<meta name="description" content="清水デンタル（Shimizu Dental）は、アメリカで暮らす日本人の方が安心して健康に過ごせるよう設立されたアトランタのバイリンガル歯科です。一般歯科・歯科検診・インプラント・歯科矯正・ホワイトニング。">
+<meta name="keywords" content="Atlanta dentist,Shimizu Dental,清水デンタル,アトランタ,歯科,日本語,虫歯,審美治療,矯正治療,ホワイトニング,予防歯科,一般歯科,カンバーランド">
+<meta property="og:title" content="清水デンタル｜アトランタの日本語対応歯科">
+<meta property="og:description" content="アトランタ・Cobb Galleriaのバイリンガル歯科。一般歯科・検診・インプラント・矯正・ホワイトニング。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dentist","name":"Shimizu Dental 清水デンタル","telephone":"+1-770-272-1819","email":"info@myhaishasan.com","url":"https://www.myhaishasan.com/","address":{"@type":"PostalAddress","streetAddress":"100 Galleria Parkway Suite 670","addressLocality":"Atlanta","addressRegion":"GA","postalCode":"30339","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Friday","Saturday"],"opens":"09:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Friday","Saturday"],"opens":"14:00","closes":"18:00"}],"availableLanguage":["Japanese","English"]}</script>
+<style>
+/*
+VOICE: calm, clinical-warm, Apple-like restraint; few hues, generous but not empty space.
+IDEA: the clinic's own printed appointment card — white stock, gold foil logo, crisp type.
+PICTURE: the clinic's real photos (lobby, doctor, treatment room) as a full-bleed hero slideshow.
+COLOUR and TYPE: white #fff + mist #f5f5f7, ink #1d1d1f, gold from the logo #8b6b22; Noto Sans JP + Cormorant for the brand name.
+LAYOUT: fixed compact header, hero directly under it, uniform card grids (3/2 per row on phone), modal cards that float up.
+*/
+:root{color-scheme:light;--bg:#fff;--mist:#f5f5f7;--ink:#1d1d1f;--sub:#6e6e73;--line:#e3e3e6;--gold:#8b6b22;--gold2:#c9a24d;--r:18px;--hh:60px;--gap:20px;--pad:max(4vw,20px);--st:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hdh,var(--hh)) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;overflow-x:clip;padding-top:var(--hdh,calc(var(--hh) + var(--st) + 1px))}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{line-height:1.3;margin:0;text-wrap:balance;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(24px,3.2vw,34px)}
+h3{font-size:18px}
+p{margin:0}
+.lead{color:var(--sub);font-size:clamp(15px,1.6vw,17px);margin-top:10px;max-width:46em}
+.sec{padding:clamp(44px,6vw,80px) 0}
+.sec.mist{background:var(--mist)}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:clamp(20px,3vw,32px)}
+.more{font-size:15px;color:var(--gold);text-decoration:none;font-weight:500;white-space:nowrap}
+.more:hover{text-decoration:underline}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;padding-top:var(--st);background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(0,0,0,.08)}
+.hd-in{height:var(--hh);display:flex;align-items:center;gap:18px;max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.logo{display:flex;align-items:center;flex:none}.logo img{height:34px;width:auto}
+.gnav{display:flex;gap:4px;margin-left:auto;align-items:center}
+.gnav a{font-size:14px;text-decoration:none;padding:8px 10px;border-radius:8px;color:#333;white-space:nowrap}
+.gnav a:hover,.gnav a[aria-current=page]{color:var(--gold)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--gold);color:#fff;text-decoration:none;font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s}
+.cta svg{width:18px;height:18px;flex:none}
+.cta:hover{background:#755a1b}.cta:active{transform:scale(.97)}
+.cta.ghost{background:transparent;color:var(--gold);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.cta.ghost:hover{background:rgba(139,107,34,.08)}
+.hd .cta{min-height:38px;padding:0 16px;font-size:14px}
+.lang{border:0;background:var(--mist);border-radius:999px;height:36px;padding:0 12px;font-size:13px;cursor:pointer;flex:none}
+.ib{display:none;width:44px;height:44px;border:0;background:transparent;border-radius:12px;align-items:center;justify-content:center;cursor:pointer;flex:none;text-decoration:none}
+.ib svg{width:22px;height:22px}
+.drawer{position:fixed;left:0;right:0;top:var(--hdh,calc(var(--hh) + var(--st)));z-index:49;background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);padding:8px var(--pad) 20px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.25s;max-height:calc(100dvh - var(--hh) - var(--st));overflow:auto}
+.drawer.open{transform:none;opacity:1;visibility:visible}
+.drawer a.dl{display:flex;justify-content:space-between;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px}
+.drawer .cta{width:100%;margin-top:16px}
+
+/* hero */
+.hero{position:relative;background:#111;overflow:hidden;aspect-ratio:2000/640;max-height:calc(78vh - var(--hh));min-height:340px;width:100%}
+.hero .sl{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.hero .sl.on{opacity:1}
+.hero .sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 7s ease-out}
+.hero .sl.on img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.15) 55%,transparent),linear-gradient(0deg,rgba(0,0,0,.35),transparent 40%)}
+.hero-tx{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 var(--pad) clamp(24px,4vw,48px);max-width:1280px;margin:0 auto;color:#fff}
+.hero-tx .brand{font:600 clamp(17px,2vw,22px)/1 "Cormorant Garamond",serif;letter-spacing:.04em;color:#f0d79a}
+.hero-tx h1{font-size:clamp(24px,4.2vw,50px);margin-top:10px;max-width:18em;line-height:1.22;word-break:keep-all;overflow-wrap:anywhere}
+.hero-tx p{margin-top:12px;font-size:clamp(14px,1.5vw,17px);max-width:34em;color:rgba(255,255,255,.88)}
+.hero-tx .btns{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.hero-tx .cta.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8)}
+.dots{position:absolute;z-index:3;right:var(--pad);bottom:20px;display:flex;gap:4px}
+.dots button{width:28px;height:28px;border:0;background:transparent;cursor:pointer;padding:0;display:grid;place-items:center}
+.dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5);transition:.3s}
+.dots button.on::before{background:#fff;width:20px;border-radius:4px}
+
+/* info strip */
+.info{background:var(--bg);border-bottom:1px solid var(--line)}
+.info-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:var(--gap);align-items:center;padding-top:18px;padding-bottom:18px}
+.inf{display:flex;gap:12px;align-items:center}
+.inf svg{width:22px;height:22px;flex:none;color:var(--gold)}
+.inf b{display:block;font-size:12px;color:var(--sub);font-weight:500}
+.inf span{font-size:15px;font-weight:500}
+.inf a{text-decoration:none;white-space:nowrap}
+
+/* cards */
+.grid{display:grid;gap:var(--gap)}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g6{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.card{display:flex;flex-direction:column;text-align:left;background:var(--bg);border:0;border-radius:var(--r);overflow:hidden;text-decoration:none;cursor:pointer;padding:0;box-shadow:0 1px 2px rgba(0,0,0,.04),0 4px 18px rgba(0,0,0,.06);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;height:100%;width:100%}
+.mist .card{background:#fff}
+.card .ph{aspect-ratio:4/3;background:var(--mist);overflow:hidden;position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.card .ph.fit{background:#fff}.card .ph.fit img{object-fit:contain;padding:8%}
+.card .tx{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .tag{font-size:12px;color:var(--gold);font-weight:500}
+.card h3{font-size:18px}
+.card p{font-size:14px;color:var(--sub);line-height:1.65;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .go{margin-top:auto;padding-top:8px;font-size:13px;color:var(--gold);font-weight:500}
+@media(hover:hover){.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(0,0,0,.05),0 14px 34px rgba(0,0,0,.10)}.card:hover .ph img{transform:scale(1.04)}}
+.card:active{transform:scale(.98)}
+.mini{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;aspect-ratio:1/1;background:var(--bg);border-radius:16px;text-decoration:none;text-align:center;padding:12px 8px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 4px 14px rgba(0,0,0,.05);transition:transform .3s,box-shadow .3s;font-size:14px;font-weight:500;line-height:1.35}
+.mist .mini{background:#fff}
+.mini svg{width:28px;height:28px;color:var(--gold)}
+@media(hover:hover){.mini:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.09)}}
+
+/* split / message */
+.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split .pic{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.split .pic img{width:100%;height:100%;object-fit:cover}
+.split p+p{margin-top:14px}
+.body-tx{font-size:16px;color:#333}
+
+/* page head */
+.ph-head{padding:clamp(20px,3vw,36px) 0 clamp(20px,3vw,32px);border-bottom:1px solid var(--line)}
+.crumb{font-size:13px;color:var(--sub);margin-bottom:8px}
+.crumb a{text-decoration:none;color:var(--sub)}.crumb a:hover{color:var(--gold)}
+.ph-head h1{font-size:clamp(28px,4vw,42px)}
+.ph-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.ph-hero .im{border-radius:var(--r);overflow:hidden;background:var(--mist);aspect-ratio:16/10}
+.ph-hero .im img{width:100%;height:100%;object-fit:cover}
+.ph-hero .im.fit{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}.ph-hero .im.fit img{object-fit:contain;padding:6%}
+
+/* detail blocks */
+.blocks{display:grid;gap:var(--gap)}
+.blk{background:var(--mist);border-radius:var(--r);padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:start}
+.blk h3{font-size:20px;margin-bottom:8px}
+.blk p,.blk li{color:#333;font-size:16px}
+.blk .fig{background:#fff;border-radius:12px;padding:12px;width:clamp(140px,22vw,260px)}
+.blk .fig img{width:100%;height:auto}
+.blk .num{display:inline-block;font:600 15px/1 "Cormorant Garamond",serif;color:var(--gold);margin-bottom:6px;font-size:18px}
+ul.ck{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
+ul.ck li{padding-left:22px;position:relative}
+ul.ck li::before{content:"";position:absolute;left:2px;top:.62em;width:10px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.note{font-size:14px;color:var(--sub);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;box-shadow:inset 0 0 0 1px var(--line)}
+
+/* hours */
+.hours{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:14px;overflow:hidden}
+.hours th,.hours td{padding:12px 6px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.hours th:first-child,.hours td:first-child{text-align:left;padding-left:16px}
+.hours thead th{font-weight:500;color:var(--sub);font-size:13px;background:var(--mist)}
+.hours .o{color:var(--gold);font-weight:700}.hours .x{color:#b0b0b5}
+.hours tr:last-child td{border-bottom:0}
+
+/* staff page */
+.prof{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(24px,4vw,44px) 0;border-bottom:1px solid var(--line)}
+.prof:last-child{border-bottom:0}
+.prof .im{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--mist)}
+.prof .im img{width:100%;height:100%;object-fit:cover}
+.prof .role{color:var(--gold);font-size:14px;font-weight:500}
+.prof h2{font-size:clamp(22px,2.6vw,30px);margin:4px 0 2px}
+.prof .en{color:var(--sub);font-size:15px;margin-bottom:14px}
+
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap)}
+.box{background:var(--mist);border-radius:var(--r);padding:clamp(20px,3vw,32px)}
+.box h3{margin-bottom:12px;font-size:19px}
+.dlist{display:grid;gap:14px;margin:0}
+.dlist dt{font-size:13px;color:var(--sub)}
+.dlist dd{margin:2px 0 0;font-size:17px;font-weight:500}
+.dlist a{text-decoration:none}
+.big-tel{font-size:clamp(26px,3.4vw,34px);font-weight:700;letter-spacing:.02em;text-decoration:none;display:inline-block;margin-top:2px;white-space:nowrap}
+.row-btn{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+/* CTA band */
+.band{background:#1d1d1f;color:#fff}
+.band-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-top:clamp(32px,4vw,48px);padding-bottom:clamp(32px,4vw,48px)}
+.band h2{font-size:clamp(22px,2.8vw,30px)}
+.band p{color:#c7c7cc;margin-top:6px;font-size:15px}
+.band .tel{font-size:clamp(24px,3vw,30px);font-weight:700;color:#fff;text-decoration:none;white-space:nowrap}
+.band .btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.band .cta.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+
+/* footer */
+.ft{background:var(--mist);padding:clamp(36px,5vw,56px) 0 calc(28px + env(safe-area-inset-bottom,0px));font-size:14px;color:#424245}
+.ft-in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:28px}
+.ft img{height:34px;width:auto;margin-bottom:12px}
+.ft h4{margin:0 0 10px;font-size:13px;color:var(--sub);font-weight:500}
+.ft ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.ft a{text-decoration:none}.ft a:hover{color:var(--gold)}
+.ft .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
+
+/* views & reveal */
+.view{display:none}
+.view.on{display:block;animation:vin .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* overlay / card modal */
+.ov{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;gap:16px;padding:calc(16px + var(--st)) 16px calc(16px + env(safe-area-inset-bottom,0px))}
+.ov[hidden]{display:none}
+.scrim{position:absolute;inset:0;background:rgba(20,20,22,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:0;transition:opacity .4s ease}
+.ov.show .scrim{opacity:1}
+.sheet{position:relative;z-index:2;width:min(760px,100%);max-height:min(88dvh,900px);background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.35);will-change:transform;transform-origin:center}
+.media{position:relative;flex:none;background:var(--mist)}
+.media img{width:100%;max-height:46dvh;object-fit:cover}
+.media.fit{background:#fff;border-bottom:1px solid var(--line)}
+.media.fit img{height:min(34dvh,260px);object-fit:contain;padding:18px}
+.media.bare{height:0}
+.x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;cursor:pointer;display:grid;place-items:center;z-index:3;transition:background .2s,transform .2s}
+.x::after{content:"";position:absolute;inset:-6px}
+.x:hover{background:rgba(0,0,0,.65)}.x:active{transform:scale(.92)}
+.x svg{width:16px;height:16px}
+.media.bare .x{background:var(--mist);color:var(--ink)}
+.cnt{position:absolute;left:14px;bottom:12px;background:rgba(0,0,0,.45);color:#fff;font-size:12px;border-radius:999px;padding:3px 10px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.sbody{overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:22px clamp(20px,3vw,32px) 26px}
+.sbody .tag{font-size:13px;color:var(--gold);font-weight:500}
+.sbody h2{font-size:clamp(22px,2.6vw,28px);margin:4px 0 10px}
+.sbody p{color:#333}
+.sbody p+p{margin-top:12px}
+.sbody .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.hint{font-size:12px;color:var(--sub);margin-top:18px;display:none}
+.nav{position:relative;z-index:2;flex:none;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.9);cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.2);transition:transform .2s,opacity .3s;opacity:0}
+.ov.show .nav{opacity:1}
+.nav:hover{transform:scale(1.06)}
+.nav svg{width:20px;height:20px}
+body.lock{position:fixed;left:0;right:0;overflow:hidden}
+
+/* responsive */
+@media(max-width:1080px){.gnav a{padding:8px 7px;font-size:13px}}
+@media(max-width:980px){
+  .gnav,.hd .cta.hide-m{display:none}
+  .ib{display:inline-flex}
+  .hd-in{gap:6px}.logo{margin-right:auto}
+  .g6{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .info-in{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .info-in .cta{grid-column:1/-1}
+  .ft-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft-in>div:first-child{grid-column:1/-1}
+}
+@media(max-width:760px){
+  :root{--gap:12px;--hh:56px;--r:14px}
+  .logo img{height:28px}
+  .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g6{gap:10px}
+  .hero{aspect-ratio:4/3.3;max-height:none;min-height:0}
+  .hero::after{background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,.2) 60%,rgba(0,0,0,.05))}
+  .hero-tx p{display:none}
+  .hero-tx .btns .cta{min-height:42px;padding:0 16px;font-size:14px}
+  .dots{bottom:auto;top:10px;right:10px}
+  .info-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 12px}
+  .info-in .inf:nth-child(3){grid-column:1/-1}
+  .card .tx{padding:12px 12px 14px;gap:4px}
+  .card h3{font-size:15px}.card p{font-size:12.5px;-webkit-line-clamp:2}.card .tag{font-size:11px}.card .go{font-size:12px}
+  .mini{font-size:12.5px;gap:8px;border-radius:14px}.mini svg{width:24px;height:24px}
+  .split,.ph-hero,.prof,.ct{grid-template-columns:minmax(0,1fr)}
+  .ph-hero .im{order:-1}
+  .blk{grid-template-columns:minmax(0,1fr)}.blk .fig{width:min(260px,100%)}
+  .hours{font-size:14px}.hours th,.hours td{padding:10px 2px}.hours th:first-child,.hours td:first-child{padding-left:10px}
+  .ov{padding:calc(10px + var(--st)) 10px calc(10px + env(safe-area-inset-bottom,0px));gap:0}
+  .sheet{max-height:calc(100dvh - 20px - var(--st) - env(safe-area-inset-bottom,0px));border-radius:20px}
+  .nav{display:none}
+  .hint{display:block}
+  .x{width:44px;height:44px}
+  .band-in{flex-direction:column;align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#home" aria-label="清水デンタル ホーム"><img src="img/logo.webp" alt="Shimizu Dental 清水デンタル Atlanta Georgia" width="435" height="88"></a>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー"></nav>
+    <button class="lang" id="lang" type="button" aria-label="Language">EN</button>
+    <a class="cta hide-m" id="hcta" href="#contact"></a>
+    <a class="ib" id="htel" href="tel:+17702721819" aria-label="電話"><svg viewBox="0 0 24 24" fill="none" stroke="#8b6b22" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+    <button class="ib" id="mbtn" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="mic" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<main id="app"><noscript><p style="padding:40px 20px">清水デンタル（Shimizu Dental）100 Galleria Parkway Suite 670, Atlanta, GA 30339 / TEL 770-272-1819 / info@myhaishasan.com</p></noscript></main>
+
+<footer class="ft" id="ft"></footer>
+
+<div class="ov" id="ov" hidden>
+  <div class="scrim" id="scrim"></div>
+  <button class="nav" id="prev" type="button" aria-label="前へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="stitle">
+    <div class="media" id="media"><img id="mimg" alt=""><button class="x" id="x" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><span class="cnt" id="cnt"></span></div>
+    <div class="sbody" id="sbody"></div>
+  </div>
+  <button class="nav" id="next" type="button" aria-label="次へ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<script>
+{
+/* ---------- content (from myhaishasan.com) ---------- */
+const TEL_JA='770-272-1819', TEL_EN='770-272-1818', MAIL='info@myhaishasan.com';
+const PDF='https://myhaishasan.com/images/SD_monshin.pdf';
+const MAP='https://www.google.com/maps/search/?api=1&query=100+Galleria+Parkway+Suite+670+Atlanta+GA+30339';
+const ADDR='100 Galleria Parkway Suite 670, Atlanta, GA 30339';
+let lang='ja';try{lang=localStorage.getItem('sd-lang')||'ja'}catch(e){}
+const t=o=>o==null?'':typeof o==='string'?o:(o[lang]??o.ja);
+const tel=()=>lang==='en'?TEL_EN:TEL_JA;
+const telHref=()=>'tel:+1'+tel().replace(/-/g,'');
+
+const UI={
+ nav:[['clinic',{ja:'クリニック案内',en:'Clinic'}],['services',{ja:'診療案内',en:'Services'}],['first',{ja:'初めての方へ',en:'First Visit'}],['staff',{ja:'スタッフ紹介',en:'Staff'}],['tour',{ja:'院内ツアー',en:'Tour'}],['contact',{ja:'アクセス・お問い合わせ',en:'Access & Contact'}]],
+ book:{ja:'ご予約・お問い合わせ',en:'Appointments'},
+ call:{ja:'電話で予約する',en:'Call to book'},
+ home:{ja:'ホーム',en:'Home'},
+ more:{ja:'詳細を見る',en:'Learn more'},
+ all:{ja:'すべて見る',en:'View all'},
+ open:{ja:'開いて見る',en:'Open'},
+ days:{ja:'診療日',en:'Open days'},daysV:{ja:'月・金・土曜日',en:'Mon, Fri, Sat'},
+ hrs:{ja:'受付時間',en:'Hours'},hrsV:{ja:'9:00〜18:00',en:'9:00 AM – 6:00 PM'},
+ closed:{ja:'休診日：火・水・木・日曜日',en:'Closed Tue, Wed, Thu and Sun'},
+ telL:{ja:'お電話（完全予約制）',en:'Phone (by appointment)'},
+ hint:{ja:'左右スワイプで切り替え／下にスワイプで閉じる',en:'Swipe left/right to browse · swipe down to close'},
+ form:{ja:'問診票をダウンロード（PDF）',en:'Download patient form (PDF)'},
+};
+
+const SVC=[
+ {id:'first',img:'tour-reception',tag:{ja:'New Patients',en:'New Patients'},title:{ja:'初めての方へ',en:'First Visit'},
+  lead:{ja:'まずはお電話で症状をお聞かせください。当院は完全予約制です。',en:'Please call us first and tell us about your symptoms. We see patients by appointment only.'},
+  body:{ja:['ご予約の前に、お名前・生年月日・歯科保険（ID番号、Group番号など）・ご連絡先をお伺いします。','初診ではお口の状態をチェックします。問診票を印刷・ご記入のうえお持ちください。'],en:['Before booking, we will ask for your name, date of birth, dental insurance details (ID and group numbers) and contact information.','Your first visit begins with an oral exam. Please print, complete and bring the patient form.']},
+  steps:[
+   {h:{ja:'お電話でご連絡',en:'Call us'},p:{ja:`どのような症状か、お電話（${TEL_JA}）でお知らせください。初めての患者様には、ご予約の前に以下をお伺いします。`,en:`Call us and describe your symptoms. Before booking, we will ask new patients for the following.`},li:{ja:['氏名','生年月日','歯科保険をお持ちの場合は、ID番号・Group番号など','ご本人の連絡先'],en:['Name','Date of birth','Dental insurance ID and group numbers, if insured','Your contact information']}},
+   {h:{ja:'ご予約',en:'Appointment'},p:{ja:'当院は完全予約制です。初めての患者様には、まずお口の状態をチェックするためのご予約をお取りします。アレルギーの有無などを確認する問診票が必要ですので、PDFをプリントアウトし、ご記入のうえお持ちください。',en:'We see patients by appointment only. New patients first book an oral check-up. A patient form (covering allergies and more) is required — please print the PDF, fill it in and bring it with you.'},pdf:1},
+   {h:{ja:'受診',en:'Your visit'},p:{ja:'検診の結果をふまえ、患者様とご相談しながら治療計画を立てます。必要に応じて次回のご予約をお取りください。',en:'Based on the exam, we plan your treatment together with you. Book your next visit as needed.'},note:{ja:'※ご予約の変更は、ご予約日の48時間前までにご連絡ください。',en:'* To change an appointment, please contact us at least 48 hours in advance.'}},
+   {h:{ja:'次回のご予約',en:'Next appointment'},p:{ja:'受付スタッフが丁寧にご案内します。',en:'Our front desk staff will take care of your next booking.'}}
+  ]},
+ {id:'general',img:'hero-doctor',tag:{ja:'General',en:'General'},title:{ja:'一般歯科',en:'General Dentistry'},
+  lead:{ja:'早期発見・早期治療を大切に。約6か月ごとの定期健診をおすすめしています。',en:'Early detection and early treatment. We recommend check-ups about every six months.'},
+  body:{ja:['虫歯や歯周病だけでなく、口の中の粘膜、顎関節、歯並び、噛み合わせ、唾液の量や質まで、口腔全体を細かく確認し、疾患の早期発見につなげます。','患者様お一人おひとりに合った予防方法もご提案します。'],en:['Beyond cavities and gum disease, we check the whole mouth — soft tissue, jaw joints, alignment, bite, and the amount and quality of saliva — to catch problems early.','We also suggest prevention tailored to each patient.']},
+  secs:[
+   {h:{ja:'歯周病治療',en:'Periodontal treatment'},p:{ja:'歯周病は、歯と歯肉の境目に付着したプラーク（歯垢）の細菌によって起こる病気で、進行すると最終的に歯を失うことがあります。若い世代で歯を失う主な原因は虫歯ですが、40代以降では歯周病が最大の原因とされています。日本は「歯周病大国」とも呼ばれ、35歳以上の約8割が歯周病にかかっているといわれます。痛みなどの自覚症状がほとんどないため、気づいたときには進行していることが多いのが大きな問題です。',en:'Periodontal disease is caused by bacteria in plaque along the gum line and, if it progresses, can lead to tooth loss. In younger people cavities are the main cause of tooth loss, but from the 40s on, gum disease is the biggest cause. It is said that about 80% of people in Japan over 35 have gum disease. Because it causes almost no pain, it is often advanced by the time it is noticed.'}},
+   {h:{ja:'神経治療（根管治療）',en:'Root canal therapy'},img:'root',p:{ja:'歯の根の中には、神経が通る非常に細い管があります。虫歯が神経まで達した場合や、外からの刺激で根管内に感染が広がった場合は、管の中を清掃して感染物質を取り除く必要があります。この治療を根管治療といいます。',en:'Inside each tooth root is a very fine canal that holds the nerve. When decay reaches the nerve, or infection spreads inside the canal, the canal must be cleaned and the infected material removed. This is root canal therapy.'}},
+   {h:{ja:'クラウン',en:'Crowns'},img:'crown',p:{ja:'虫歯などで大きく欠けた歯（歯根だけが残っている場合も含む）に、セラミック製のクラウン（冠）をかぶせ、歯の色・形・並びを整える治療です。',en:'A ceramic crown is placed over a badly damaged tooth (even when only the root remains) to restore its colour, shape and alignment.'}}
+  ]},
+ {id:'checkup',img:'tour-xray',tag:{ja:'Prevention',en:'Prevention'},title:{ja:'歯科検診',en:'Check-ups'},
+  lead:{ja:'痛みが出てからではなく、定期的なプロのメインテナンスを。',en:'Regular professional care — before anything hurts.'},
+  body:{ja:['歯科検診は、病気を早い段階で見つけ、治療や予防につなげるためのものです。細かく検診することで、口の中の疾患を早期に発見できます。','多くの歯科保険は6か月に1回の検診を対象としています。適用条件はご加入の保険により異なりますので、ご不明な点はお問い合わせください。'],en:['Check-ups find problems early so they can be treated or prevented. A thorough exam catches oral disease at an early stage.','Many dental insurance plans cover a check-up every six months. Coverage depends on your plan — please ask us if you are unsure.']},
+  chips:{ja:['歯石除去・歯面清掃','X線検査','虫歯の検査','噛み合わせの検査','口腔癌の検査','フッ素塗布（小児）'],en:['Scaling & polishing','X-rays','Cavity exam','Bite exam','Oral cancer screening','Fluoride (children)']},
+  secs:[
+   {h:{ja:'歯石除去・歯面清掃',en:'Scaling & polishing'},img:'siseki',p:{ja:'歯垢に唾液中のカルシウムなどが沈着すると歯石になります。歯石は表面がでこぼこしていて歯垢がたまりやすく、放置するとさらに厚く硬くなります。歯ブラシでは取れず、歯肉の炎症や歯周病の原因になるため、定期的に医院での歯面清掃をおすすめします。',en:'Tartar forms when calcium from saliva hardens plaque. Its rough surface collects more plaque and it grows thicker and harder over time. Brushing cannot remove it, and it causes gum inflammation and periodontal disease, so regular professional cleaning is recommended.'}},
+   {h:{ja:'X線検査',en:'X-rays'},img:'xray',p:{ja:'デジタルレントゲンで口腔内を正確に診断します。従来のアナログ式に比べて放射線量が少なく、体への負担が少なくなっています。',en:'Digital X-rays give an accurate diagnosis with less radiation than conventional film, so they are gentler on the body.'}},
+   {h:{ja:'フッ素塗布（小児）',en:'Fluoride (children)'},p:{ja:'歯垢を取り除いた歯の表面に高濃度のフッ化物を塗ると、酸に溶けにくい強い歯になります。生えたばかりの子どもの歯に特に効果的で、定期的な塗布をおすすめします。フッ素配合歯みがき剤の虫歯予防率は、約2年間の使用で20〜30％とされ、長く続けるほど高まります。当院では毎日ご家庭で使えるフッ素製品も販売しています。詳しくはスタッフにご相談ください。',en:'Applying concentrated fluoride to clean tooth surfaces makes teeth more resistant to acid. It works especially well on newly erupted children’s teeth, so regular application is recommended. Fluoride toothpaste is said to reduce cavities by 20–30% over about two years, and more with longer use. We also sell fluoride products for daily home use — ask our staff.'},li:{ja:['歯の質を強くする','歯の修復を進める','歯垢（プラーク）の生成を抑える','子どもの虫歯予防に役立つ'],en:['Strengthens enamel','Helps repair teeth','Reduces plaque formation','Helps prevent cavities in children']}},
+   {h:{ja:'シーラント（小児）',en:'Sealants (children)'},img:'sealant',p:{ja:'虫歯になりやすい奥歯の溝や凹みを埋める予防処置で、特に生えたばかりの6歳臼歯におすすめです。欠けたり外れたりすることがあるため、定期検診で効果が保たれているか確認することが大切です。',en:'Sealants fill the grooves of back teeth where cavities start, and are especially recommended for newly erupted 6-year molars. They can chip or come off, so regular check-ups confirm they are still working.'},note:{ja:'※シーラントは通常の歯科検診には含まれません。ご希望の方はご相談ください。',en:'* Sealants are not included in a regular check-up. Please ask if you are interested.'}}
+  ]},
+ {id:'implant',img:'implant-a',fit:1,tag:{ja:'Implants',en:'Implants'},title:{ja:'インプラント',en:'Dental Implants'},
+  lead:{ja:'失った歯の部分にチタン製の人工歯根を埋め込み、義歯を支える治療です。',en:'A titanium root is placed where a tooth was lost to support a replacement tooth.'},
+  body:{ja:['隣の健康な歯を削る必要がなく、噛む力が顎の骨に伝わるため、骨が痩せにくいとされています。','治療は診査・一次手術・治癒期間・二次手術・人工歯の装着の5つのステップで進みます。'],en:['Healthy neighbouring teeth do not need to be ground down, and chewing forces reach the jawbone, which helps prevent bone loss.','Treatment follows five steps: exam, first surgery, healing, second surgery, and fitting the new tooth.']},
+  steps:[
+   {h:{ja:'診査と治療計画',en:'Exam and planning'},p:{ja:'失った歯の本数や、インプラントを埋める骨の硬さ・大きさ・位置によって治療法が変わります。噛む力の方向や強さ、無理なく続けられる口腔ケアなどを総合的に検討して計画を立てます。',en:'The approach depends on how many teeth are missing and on the hardness, size and position of the bone. We plan around bite direction and force, and the home care you can keep up.'}},
+   {h:{ja:'一次手術',en:'First surgery'},img:'implant-a',p:{ja:'顎の骨にインプラントを埋め込みます。',en:'The implant is placed in the jawbone.'}},
+   {h:{ja:'治癒期間',en:'Healing'},p:{ja:'一次手術後、3〜6か月ほど置くことで、インプラントと骨がしっかり結合します（オッセオインテグレーション）。この間、仮歯を使える場合もあります。',en:'Over about 3–6 months the implant fuses firmly with the bone (osseointegration). A temporary tooth may be possible during this time.'}},
+   {h:{ja:'二次手術',en:'Second surgery'},img:'implant-b',p:{ja:'歯ぐきを開き、人工の歯を取り付ける準備をします。その後、歯ぐきが治るまで1〜6週間ほど待ちます。',en:'The gum is opened to prepare for the new tooth, followed by about 1–6 weeks for the gum to heal.'}},
+   {h:{ja:'人工の歯の作製・装着',en:'Making and fitting the tooth'},p:{ja:'歯ぐきが治ったら型を取り、形や色を患者様に合わせた人工の歯を作製して、インプラントに取り付けます。',en:'Once the gum has healed, an impression is taken and a tooth matched to your shape and colour is made and attached to the implant.'}}
+  ]},
+ {id:'braces',img:'invisalign',fit:1,tag:{ja:'Orthodontics',en:'Orthodontics'},title:{ja:'歯科矯正',en:'Orthodontics'},
+  lead:{ja:'歯並びや噛み合わせを整え、きれいに噛み合う状態へ導きます。',en:'Straightening teeth and correcting the bite.'},
+  body:{ja:['基本的に歯を削って差し歯にすることはなく、矯正装置で歯や顎の骨にゆっくり力を加えて動かしていきます。','歯並びがそろっていない状態や、上下の歯が正しく噛み合わない状態を「不正咬合」といいます。'],en:['Teeth are generally not ground down or capped; instead, appliances apply gentle force over time to move them.','Crooked teeth or a bite where upper and lower teeth do not meet properly is called malocclusion.']},
+  secs:[
+   {h:{ja:'メタルブラケット',en:'Metal brackets'},img:'metal-bracket',p:{ja:'金属製の装置で、丈夫さに優れ、多くの種類の不正咬合に対応できます。他の装置より費用を抑えられる点も特長です。',en:'Durable metal appliances that can treat many types of malocclusion, and cost less than other options.'}},
+   {h:{ja:'インビザライン',en:'Invisalign'},img:'invisalign',p:{ja:'一人ひとりに合わせて作られた透明なマウスピース型の装置を、1か月から数か月ごとに交換しながら装着し、歯並びを整えていく方法です。',en:'Custom-made clear aligners are worn and replaced every one to several months to gradually straighten the teeth.'},li:{ja:['ワイヤーやブラケットを使わないため、異物感や話しにくさ、食べ物の挟まりが起きにくい','金属アレルギーの心配がない','ホワイトニングと並行して矯正治療を受けられる','外からほとんど目立たない、審美性の高い矯正システム'],en:['No wires or brackets, so less discomfort, clearer speech and less food trapping','No concern about metal allergies','Can be combined with whitening','Nearly invisible, with excellent aesthetics']}}
+  ]},
+ {id:'whitening',img:'whitening',fit:1,tag:{ja:'Dental Esthetics',en:'Dental Esthetics'},title:{ja:'ホワイトニング',en:'Whitening'},
+  lead:{ja:'歯磨きやクリーニングでは落としきれない着色を除去し、歯を白くします。',en:'Removing stains that brushing and cleaning cannot, for whiter teeth.'},
+  body:{ja:['以前は歯を削る、人工の歯をかぶせる、薄い膜を貼るといった方法が一般的でしたが、現在は安全性の高いホワイトニングが主流です。','ホワイトニングのご予約を受け付けています。'],en:['Whitening once meant grinding teeth, capping them or applying thin veneers; today, safe whitening is the standard.','We are accepting whitening appointments.']},
+  secs:[
+   {h:{ja:'ホームホワイトニング',en:'Home whitening'},p:{ja:'ご自宅や通勤中など、お好きな時間に行える方法です。歯型に合わせたマウスピースにホワイトニングジェルを入れ、毎日1〜2時間装着します。ジェルが少しずつ浸透し、徐々に白くなります。',en:'Done whenever suits you — at home or on your commute. Gel goes into custom-fitted trays worn 1–2 hours a day, gradually whitening the teeth.'},li:{ja:['効果の実感：通常1週間程度から','希望の白さまで：2週間〜2か月程度'],en:['Results usually noticeable from about one week','About 2 weeks to 2 months to reach your desired shade']}},
+   {h:{ja:'オフィスホワイトニング',en:'In-office whitening'},p:{ja:'歯に専用の薬剤を塗布して光を当て、歯を白くする方法です。施術時間が短く、即効性があります。',en:'A whitening agent is applied and activated with light. Treatment is short and results are immediate.'}},
+   {h:{ja:'デュアルホワイトニング',en:'Dual whitening'},p:{ja:'ホームホワイトニングで薬剤を浸透させながら、オフィスホワイトニングを2〜3回並行して行う方法です。両方の効果が重なり、目標の白さに達するまでの時間を大幅に短縮でき、白さも長く保ちやすくなります。',en:'Home whitening combined with 2–3 in-office sessions. The effects add up, greatly shortening the time to your target shade and helping it last longer.'}}
+  ]}
+];
+
+const STAFF=[
+ {img:'dr-shimizu',role:{ja:'歯科医師',en:'Dentist'},name:{ja:'清水 義仁',en:'Yoshi Shimizu, DDS'},en:'Yoshi Shimizu, DDS',
+  p:{ja:['1999年、カリフォルニア州ロマリンダ歯科大学を卒業。アリゾナ州、沖縄県、東京都内での勤務を経て、2008年10月よりアトランタ日本クリニック歯科にて診療を開始。','一般歯科、神経治療、オフィスホワイトニング、インプラント、親知らずの抜歯など、幅広く対応しています。'],en:['Graduated from Loma Linda University School of Dentistry, California, in 1999. After practising in Arizona, Okinawa and Tokyo, he began seeing patients at the Atlanta Japanese clinic dental office in October 2008.','He is experienced in general and cosmetic dentistry, root canal therapy, oral surgery including wisdom teeth, dental implants and in-office whitening.']}},
+ {img:'rdh-shinohara',role:{ja:'歯科衛生士',en:'Registered Dental Hygienist'},name:{ja:'篠原 寛子',en:'Hiro Shinohara, RDH'},en:'Hiro Shinohara, RDH',
+  p:{ja:['日本で歯科衛生士免許を取得し、国内の歯科医院で4年間勤務。2008年、フロリダ州サンタフェ大学を卒業し、米国の歯科衛生士免許を取得。','2009年より国吉先生・清水先生のデンタルチームに所属しています。'],en:['Licensed as a dental hygienist in Japan, she worked at a Japanese dental office for four years. She graduated from Santa Fe College, Florida, in 2008 and earned her US hygienist licence.','She has been part of Dr. Kuniyoshi and Dr. Shimizu’s dental team since 2009, handling preventive cleanings and soft tissue care.']}},
+ {img:'rdh-tsushima',role:{ja:'歯科衛生士',en:'Registered Dental Hygienist'},name:{ja:'津島 弥生',en:'Yayoi Tsushima, RDH'},en:'Yayoi Tsushima, RDH',
+  p:{ja:['ジョージア州立プリメター大学を卒業し、歯科衛生士免許を取得。','2016年よりカンバーランドファミリーデンタルのチームスタッフとして勤務しています。'],en:['Graduated from Georgia Perimeter College and earned her dental hygienist licence.','She has been on the Cumberland Family Dental team since 2016, handling preventive cleanings and soft tissue care.']}}
+];
+
+const TOUR=[
+ {img:'hero-room',title:{ja:'院内設備',en:'Facilities'},p:{ja:'最新の機器と設備を導入しています。',en:'We use up-to-date equipment and facilities.'}},
+ {img:'tour-unit',title:{ja:'疲れない診療ユニット',en:'Comfortable treatment chairs'},p:{ja:'次世代水準の診療ユニットを導入。洗練されたデザインと、段階的に角度を変えられるリクライニングチェアで、体に合わせてリラックスして治療を受けていただけます。',en:'Next-generation treatment units with a refined design and a reclining chair that adjusts in steps, so you can relax during treatment.'}},
+ {img:'tour-xray',title:{ja:'デジタルレントゲン',en:'Digital X-rays'},p:{ja:'デジタルレントゲンで口腔内を正確に診断します。従来のアナログ式より放射線量が少なく、体への負担が少なくなっています。',en:'Digital X-rays allow accurate diagnosis with less radiation than conventional film.'}},
+ {img:'tour-music',title:{ja:'映像と音楽',en:'Video and music'},p:{ja:'治療中に退屈しないよう、DVDやCDの映像・音楽をご用意しています。お好みのチャンネルをお選びいただけます。',en:'DVDs and CDs are available so treatment is never dull — choose your favourite channel.'}},
+ {img:'tour-reception',title:{ja:'総合受付',en:'Front desk'},p:{ja:'受付スタッフが丁寧に対応いたします。',en:'Our front desk staff will look after you with care.'}}
+];
+
+const COL={svc:SVC,staff:STAFF,tour:TOUR};
+
+/* ---------- icons ---------- */
+const I={
+ cal:'<path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
+ doc:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',
+ pin:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+ ppl:'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.8 0 5 2.2 5 5"/>',
+ bld:'<path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M8 8h3M8 12h3M8 16h3M3 21h18"/>',
+ tooth:'<path d="M12 5.5C10.5 4 8.5 3.5 7 4 4.5 4.8 4 7.5 4.6 10c.5 2 1.2 3.4 1.5 5.5.4 2.8 1 5 2.3 5 1.6 0 1.6-4.5 3.6-4.5s2 4.5 3.6 4.5c1.3 0 1.9-2.2 2.3-5 .3-2.1 1-3.5 1.5-5.5.6-2.5.1-5.2-2.4-6-1.5-.5-3.5 0-5 1.5z"/>',
+ mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+ arr:'<path d="M5 12h14M13 6l6 6-6 6"/>'
+};
+const ic=(n,c='')=>`<svg class="${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
+const im=(n,alt,lazy=true,w=1200,h=900)=>`<img src="img/${n}.webp" alt="${alt}" width="${w}" height="${h}"${lazy?' loading="lazy"':''} decoding="async">`;
+
+/* ---------- templates ---------- */
+const svcCard=(s,i)=>`<a class="card rv" href="#${s.id}" data-col="svc" data-i="${i}"><div class="ph${s.fit?' fit':''}">${im(s.img,t(s.title))}</div><div class="tx"><span class="tag">${t(s.tag)}</span><h3>${t(s.title)}</h3><p>${t(s.lead)}</p><span class="go">${t(UI.open)} ›</span></div></a>`;
+const staffCard=(s,i)=>`<button class="card rv" type="button" data-col="staff" data-i="${i}"><div class="ph">${im(s.img,t(s.name))}</div><div class="tx"><span class="tag">${t(s.role)}</span><h3>${t(s.name)}</h3><p>${s.en}</p><span class="go">${t(UI.open)} ›</span></div></button>`;
+const tourCard=(s,i)=>`<button class="card rv" type="button" data-col="tour" data-i="${i}"><div class="ph">${im(s.img,t(s.title))}</div><div class="tx"><h3>${t(s.title)}</h3><p>${t(s.p)}</p><span class="go">${t(UI.open)} ›</span></div></button>`;
+const minis=()=>{const m=[
+  ['#first','cal',{ja:'初めての方へ',en:'First visit'}],[PDF,'doc',{ja:'問診票PDF',en:'Patient form'}],['#contact','pin',{ja:'アクセス',en:'Access'}],
+  ['#staff','ppl',{ja:'スタッフ紹介',en:'Our team'}],['#tour','bld',{ja:'院内ツアー',en:'Clinic tour'}],['#contact','phone',{ja:'お問い合わせ',en:'Contact'}]];
+ return m.map(([h,n,l])=>`<a class="mini rv" href="${h}"${h.startsWith('http')?' target="_blank" rel="noopener"':''}>${ic(n)}<span>${t(l)}</span></a>`).join('')};
+const hoursTbl=()=>{const d=lang==='en'?['Mon','Tue','Wed','Thu','Fri','Sat','Sun']:['月','火','水','木','金','土','日'];const on=[1,0,0,0,1,1,0];
+ const row=l=>`<tr><td>${l}</td>${on.map(o=>`<td class="${o?'o':'x'}">${o?'●':'—'}</td>`).join('')}</tr>`;
+ return `<table class="hours"><thead><tr><th>${lang==='en'?'Hours':'診療時間'}</th>${d.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${row('9:00–13:00')}${row('14:00–18:00')}</tbody></table><p class="note">${t(UI.closed)}${lang==='en'?' · Appointments only.':'／完全予約制'}</p>`};
+const band=()=>`<section class="band"><div class="wrap band-in"><div><h2>${lang==='en'?'Book by phone':'ご予約はお電話で'}</h2><p>${lang==='en'?'Appointments only · Mon, Fri, Sat 9:00–18:00':'完全予約制・受付 月・金・土 9:00〜18:00'}</p></div><div class="btns"><a class="tel" href="${telHref()}">${tel()}</a><a class="cta" href="${telHref()}">${ic('phone')}${t(UI.call)}</a><a class="cta ghost" href="mailto:${MAIL}">${ic('mail')}${lang==='en'?'Email':'メール'}</a></div></div></section>`;
+const head=(title,lead,crumb)=>`<div class="ph-head"><div class="wrap"><div class="crumb"><a href="#home">${t(UI.home)}</a>${crumb?` › ${crumb}`:''}</div><h1>${title}</h1>${lead?`<p class="lead">${lead}</p>`:''}</div></div>`;
+const L=(o)=>t(o);
+
+function vHome(){return `
+<section class="hero" aria-label="${lang==='en'?'Clinic photos':'院内写真'}">
+ ${['hero-lobby','hero-room','hero-doctor'].map((n,i)=>`<div class="sl${i?'':' on'}">${im(n,lang==='en'?'Shimizu Dental clinic':'清水デンタル 院内',i>0,1527,460)}</div>`).join('')}
+ <div class="hero-tx"><div class="brand">SHIMIZU DENTAL · ATLANTA</div>
+  <h1>${lang==='en'?'A bilingual dental clinic for the Atlanta community':'アトランタの<wbr>バイリンガル歯科<br>清水デンタル'}</h1>
+  <p>${lang==='en'?'Founded so that Japanese people living in the US can stay healthy and at ease — supporting the oral health of Atlanta.':'アメリカで暮らす日本人の皆さまが、安心して健康に過ごせるように。アトランタの皆さまの歯の健康を支えます。'}</p>
+  <div class="btns"><a class="cta" href="#contact">${t(UI.book)}</a><a class="cta ghost" href="#first">${lang==='en'?'First visit':'初めての方へ'}</a></div></div>
+ <div class="dots" role="tablist">${[0,1,2].map(i=>`<button type="button" data-d="${i}" class="${i?'':'on'}" aria-label="${i+1}"></button>`).join('')}</div>
+</section>
+<section class="info"><div class="wrap info-in">
+ <div class="inf">${ic('cal')}<div><b>${t(UI.days)}</b><span>${t(UI.daysV)}</span></div></div>
+ <div class="inf">${ic('clock')}<div><b>${t(UI.hrs)}</b><span>${t(UI.hrsV)}</span></div></div>
+ <div class="inf">${ic('phone')}<div><b>${t(UI.telL)}</b><span><a href="${telHref()}">${tel()}</a></span></div></div>
+ <a class="cta" href="${telHref()}">${t(UI.call)}</a>
+</div></section>
+<section class="sec"><div class="wrap">
+ <div class="sec-h"><div><h2>${lang==='en'?'Services':'診療案内'}</h2><p class="lead">${lang==='en'?'Tap a card to see the details.':'カードをタップすると詳しい内容をご覧いただけます。'}</p></div><a class="more" href="#services">${t(UI.all)} ›</a></div>
+ <div class="grid g3">${SVC.map(svcCard).join('')}</div>
+</div></section>
+<section class="sec mist"><div class="wrap">
+ <div class="sec-h"><h2>${lang==='en'?'Guide':'ご案内'}</h2></div>
+ <div class="grid g6">${minis()}</div>
+</div></section>
+<section class="sec"><div class="wrap split">
+ <div class="pic rv">${im('hero-room',lang==='en'?'Treatment room':'診療室',true,1527,460)}</div>
+ <div class="rv"><h2>${lang==='en'?'Building trust with every patient':'患者様との信頼関係を大切に'}</h2>
+  <p class="body-tx" style="margin-top:14px">${lang==='en'?'Alongside high-quality treatment, we value careful explanation (informed consent) and propose the treatment that best suits each patient. Please feel free to share any worries or questions.':'治療の質を高めることはもちろん、丁寧なご説明（インフォームドコンセント）を重視し、お一人おひとりに最適な治療をご提案します。不安なことや疑問があれば、どうぞお気軽にご相談ください。'}</p>
+  <p class="body-tx">${lang==='en'?'Our dental esthetics care — whitening, bad-breath care and gum-disease care — helps make your teeth and smile beautiful as a whole. Whitening appointments are available.':'デンタルエステでは、ホワイトニング・口臭対策・歯周病対策を通して、歯と口元を総合的に美しく整えます。ホワイトニングのご予約を受け付けています。'}</p>
+  <div class="row-btn"><a class="cta ghost" href="#clinic">${lang==='en'?'About the clinic':'クリニック案内'}</a></div></div>
+</div></section>
+<section class="sec mist"><div class="wrap">
+ <div class="sec-h"><h2>${lang==='en'?'Our team':'スタッフ紹介'}</h2><a class="more" href="#staff">${t(UI.all)} ›</a></div>
+ <div class="grid g3">${STAFF.map(staffCard).join('')}</div>
+</div></section>
+<section class="sec"><div class="wrap">
+ <div class="sec-h"><h2>${lang==='en'?'Clinic tour':'院内ツアー'}</h2><a class="more" href="#tour">${t(UI.all)} ›</a></div>
+ <div class="grid g3">${TOUR.map(tourCard).join('')}</div>
+</div></section>
+${vAccess()}
+${band()}`}
+
+function vAccess(){return `<section class="sec mist" id="access"><div class="wrap">
+ <div class="sec-h"><h2>${lang==='en'?'Hours & access':'診療時間・アクセス'}</h2></div>
+ <div class="ct">
+  <div class="box rv"><h3>${lang==='en'?'Hours':'診療時間'}</h3>${hoursTbl()}</div>
+  <div class="box rv"><h3>${lang==='en'?'Location':'所在地'}</h3><dl class="dlist">
+   <div><dt>${lang==='en'?'Address':'住所'}</dt><dd>${ADDR}</dd></div>
+   <div><dt>${t(UI.telL)}</dt><dd><a class="big-tel" href="${telHref()}">${tel()}</a></dd></div>
+   <div><dt>Email</dt><dd><a href="mailto:${MAIL}">${MAIL}</a></dd></div></dl>
+   <div class="row-btn"><a class="cta" href="${MAP}" target="_blank" rel="noopener">${ic('pin')}${lang==='en'?'Open in Google Maps':'Googleマップで見る'}</a></div></div>
+ </div></div></section>`}
+
+function vClinic(){return `${head(lang==='en'?'About the clinic':'クリニック案内',lang==='en'?'A bilingual dental clinic in Cobb Galleria, Atlanta.':'アメリカで暮らす日本人の方が安心して健やかに過ごせるよう設立された、アトランタのバイリンガル歯科です。')}
+<section class="sec" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap split">
+ <div class="pic rv">${im('hero-lobby',lang==='en'?'Waiting room and front desk':'待合室と受付',false,1527,460)}</div>
+ <div class="rv"><h2>${lang==='en'?'Welcome':'ごあいさつ'}</h2>
+ ${lang==='en'?`<p class="body-tx" style="margin-top:14px">Welcome to Cumberland Family Dental, a full-service dental practice in Cobb Galleria, Atlanta. We provide high-quality care led by Dr. Yoshi Shimizu, experienced in general and cosmetic dentistry, root canal therapy, oral surgery, dental implants and more.</p><p class="body-tx">Registered Dental Hygienists Hiro and Yayoi provide preventive cleanings and soft tissue care. Our team aims to make every visit as comfortable as possible.</p>`
+ :`<p class="body-tx" style="margin-top:14px">清水デンタルは、アメリカで暮らす日本人の方が安心して健康的に過ごせるよう設立された、日本語と英語に対応した歯科医院です。アトランタの患者様の歯の健康を支えることを目指しています。</p><p class="body-tx">治療の質を高めるとともに丁寧なご説明を重視し、お一人おひとりに最適な治療をご提案します。</p>`}
+ </div></div></section>
+<section class="sec mist"><div class="wrap"><div class="ct">
+ <div class="box rv"><h3>${lang==='en'?'Hours':'診療時間'}</h3>${hoursTbl()}</div>
+ <div class="box rv"><h3>${lang==='en'?'Requests to our patients':'患者さまへのお願い'}</h3><ul class="ck">${(lang==='en'?['We work by appointment so that we can set aside time and treat you according to plan.','Please arrive on time. Depending on the previous patient’s treatment, you may occasionally need to wait a little.','If you cannot come, please contact us in advance.']:['当院は予約制です。お時間を確保し、計画的に治療を行います。','ご予約の時間に遅れないようご来院ください。前の患者様の治療状況により、多少お待ちいただく場合があります。','ご来院できない場合は、事前にご連絡ください。']).map(x=>`<li>${x}</li>`).join('')}</ul>
+ <div class="row-btn"><a class="cta ghost" href="${PDF}" target="_blank" rel="noopener">${ic('doc')}${t(UI.form)}</a></div></div>
+</div></div></section>
+<section class="sec"><div class="wrap"><div class="sec-h"><h2>${lang==='en'?'Services':'診療科目'}</h2></div><div class="grid g3">${SVC.map(svcCard).join('')}</div></div></section>
+${band()}`}
+
+function vServices(){return `${head(lang==='en'?'Services':'診療案内',lang==='en'?'General dentistry, check-ups, implants, orthodontics and whitening.':'一般歯科・歯科検診・インプラント・歯科矯正・ホワイトニング。カードを開くと概要、「詳細を見る」で各ページへ移動します。')}
+<section class="sec" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap"><div class="grid g3">${SVC.map(svcCard).join('')}</div></div></section>${band()}`}
+
+function blkList(arr,numbered){return `<div class="blocks">${arr.map((b,i)=>`<div class="blk rv"><div>${numbered?`<span class="num">STEP ${i+1}</span>`:''}<h3>${t(b.h)}</h3><p>${t(b.p)}</p>${b.li?`<ul class="ck">${t(b.li).map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${b.note?`<p class="note">${t(b.note)}</p>`:''}${b.pdf?`<div class="row-btn"><a class="cta ghost" href="${PDF}" target="_blank" rel="noopener">${ic('doc')}${t(UI.form)}</a></div>`:''}</div>${b.img?`<div class="fig">${im(b.img,t(b.h),true,400,300)}</div>`:''}</div>`).join('')}</div>`}
+
+function vSvc(s){const i=SVC.indexOf(s);return `${head(t(s.title),'',`<a href="#services">${lang==='en'?'Services':'診療案内'}</a>`)}
+<section class="sec" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap">
+ <div class="ph-hero"><div><p style="font-size:clamp(18px,2vw,22px);font-weight:500;line-height:1.6">${t(s.lead)}</p>${t(s.body).map(p=>`<p class="body-tx" style="margin-top:12px">${p}</p>`).join('')}${s.chips?`<div class="chips">${t(s.chips).map(c=>`<span>${c}</span>`).join('')}</div>`:''}</div>
+ <div class="im${s.fit?' fit':''}">${im(s.img,t(s.title),false)}</div></div>
+ <div style="margin-top:clamp(28px,4vw,48px)">${blkList(s.steps||s.secs,!!s.steps)}</div>
+</div></section>
+<section class="sec mist"><div class="wrap"><div class="sec-h"><h2>${lang==='en'?'Other services':'その他の診療科目'}</h2></div><div class="grid g3">${SVC.map((x,j)=>j===i?'':svcCard(x,j)).join('')}</div></div></section>
+${band()}`}
+
+function vStaff(){return `${head(lang==='en'?'Our team':'スタッフ紹介',lang==='en'?'Bilingual care from a dentist and registered dental hygienists.':'歯科医師と歯科衛生士が、日本語で丁寧に対応いたします。')}
+<section><div class="wrap">${STAFF.map(s=>`<article class="prof rv"><div class="im">${im(s.img,t(s.name),true,1097,789)}</div><div><span class="role">${t(s.role)}</span><h2>${t(s.name)}</h2>${lang==='ja'?`<p class="en">${s.en}</p>`:'<div style="height:10px"></div>'}${t(s.p).map(p=>`<p class="body-tx" style="margin-top:10px">${p}</p>`).join('')}</div></article>`).join('')}</div></section>
+${band()}`}
+
+function vTour(){return `${head(lang==='en'?'Clinic tour':'院内ツアー',lang==='en'?'Up-to-date equipment and a relaxing space.':'最新の機器と設備、リラックスしていただける空間をご紹介します。カードを開くと拡大表示されます。')}
+<section class="sec" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap"><div class="grid g3">${TOUR.map(tourCard).join('')}</div></div></section>${band()}`}
+
+function vContact(){return `${head(lang==='en'?'Access & contact':'アクセス・お問い合わせ',lang==='en'?'Appointments are made by phone or email.':'ご予約・お問い合わせは、お電話またはメールで承ります。当院は完全予約制です。')}
+<section class="sec" style="padding-top:clamp(24px,3vw,40px)"><div class="wrap"><div class="ct">
+ <div class="box rv"><h3>${lang==='en'?'Book an appointment':'ご予約・お問い合わせ'}</h3><dl class="dlist">
+  <div><dt>${t(UI.telL)}</dt><dd><a class="big-tel" href="${telHref()}">${tel()}</a></dd></div>
+  <div><dt>Email</dt><dd><a href="mailto:${MAIL}">${MAIL}</a></dd></div>
+  <div><dt>${t(UI.hrs)}</dt><dd>${t(UI.daysV)} ${t(UI.hrsV)}</dd></div></dl>
+  <div class="row-btn"><a class="cta" href="${telHref()}">${ic('phone')}${t(UI.call)}</a><a class="cta ghost" href="mailto:${MAIL}">${ic('mail')}${lang==='en'?'Email us':'メールする'}</a></div>
+  <p class="note">${lang==='en'?'* To change an appointment, please contact us at least 48 hours in advance.':'※ご予約の変更は、ご予約日の48時間前までにご連絡ください。'}</p></div>
+ <div class="box rv"><h3>${lang==='en'?'Patient form':'問診票'}</h3><p class="body-tx">${lang==='en'?'Please print the patient intake form as instructed by your provider, complete it and bring it to your appointment.':'初めての方は、アレルギーの有無などを確認する問診票が必要です。PDFをプリントアウトし、ご記入のうえお持ちください。'}</p>
+  <div class="row-btn"><a class="cta ghost" href="${PDF}" target="_blank" rel="noopener">${ic('doc')}${t(UI.form)}</a><a class="cta ghost" href="#first">${lang==='en'?'First visit guide':'初めての方へ'}</a></div></div>
+</div></div></section>
+${vAccess()}`}
+
+const VIEWS={home:vHome,clinic:vClinic,services:vServices,staff:vStaff,tour:vTour,contact:vContact};
+SVC.forEach(s=>VIEWS[s.id]=()=>vSvc(s));
+const TITLES={home:{ja:'清水デンタル｜アトランタの日本語対応歯科 Shimizu Dental',en:'Shimizu Dental | Bilingual Dentist in Atlanta'}};
+
+/* ---------- shell ---------- */
+const $=s=>document.querySelector(s), app=$('#app');
+function shell(){
+ document.documentElement.lang=lang;
+ $('#gnav').innerHTML=UI.nav.map(([h,l])=>`<a href="#${h}" data-v="${h}">${t(l)}</a>`).join('');
+ $('#hcta').textContent=t(UI.book);
+ $('#lang').textContent=lang==='ja'?'EN':'日本語';
+ $('#htel').href=telHref();
+ $('#drawer').innerHTML=UI.nav.map(([h,l])=>`<a class="dl" href="#${h}" data-v="${h}">${t(l)}<span aria-hidden="true">›</span></a>`).join('')+`<a class="dl" href="#home">${t(UI.home)}<span>›</span></a><a class="cta" href="${telHref()}">${ic('phone')}${t(UI.call)}　${tel()}</a>`;
+ $('#ft').innerHTML=`<div class="wrap"><div class="ft-in"><div><img src="img/logo.webp" alt="Shimizu Dental" width="435" height="88" loading="lazy"><p>${ADDR}<br>TEL <a href="${telHref()}">${tel()}</a>　<a href="mailto:${MAIL}">${MAIL}</a><br>${t(UI.daysV)} ${t(UI.hrsV)}／${t(UI.closed)}</p></div>
+ <div><h4>${lang==='en'?'Clinic':'クリニック'}</h4><ul>${UI.nav.map(([h,l])=>`<li><a href="#${h}">${t(l)}</a></li>`).join('')}</ul></div>
+ <div><h4>${lang==='en'?'Services':'診療科目'}</h4><ul>${SVC.map(s=>`<li><a href="#${s.id}">${t(s.title)}</a></li>`).join('')}<li><a href="${PDF}" target="_blank" rel="noopener">${t(UI.form)}</a></li></ul></div></div>
+ <div class="copy">Copyright © SHIMIZU DENTAL All Rights Reserved.</div></div>`;
+}
+let cur='';
+function route(force){
+ let v=location.hash.slice(1)||'home';
+ if(!VIEWS[v]) v='home';
+ if(v===cur&&!force) return;
+ cur=v; closeDrawer();
+ app.innerHTML=`<div class="view on" data-view="${v}">${VIEWS[v]()}</div>`;
+ const nv=SVC.some(x=>x.id===v)&&v!=='first'?'services':v;
+ document.querySelectorAll('[data-v]').forEach(a=>{if(a.dataset.v===nv)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const s=SVC.find(x=>x.id===v);
+ document.title=v==='home'?t(TITLES.home):`${s?t(s.title):t((UI.nav.find(n=>n[0]===v)||[,UI.home])[1])}｜${lang==='en'?'Shimizu Dental Atlanta':'清水デンタル アトランタ'}`;
+ window.scrollTo({top:0,behavior:'instant'});
+ reveal(); hero();
+}
+/* reveal on scroll */
+let io;
+function reveal(){
+ if(io) io.disconnect();
+ if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));return}
+ io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+ document.querySelectorAll('.rv').forEach((e,i)=>{e.style.transitionDelay=(e.closest('.grid')?(Array.from(e.parentNode.children).indexOf(e)%6)*60:0)+'ms';io.observe(e)});
+}
+/* hero slideshow */
+let ht;
+function hero(){
+ clearInterval(ht);const sl=document.querySelectorAll('.hero .sl'),ds=document.querySelectorAll('.dots button');if(!sl.length)return;
+ let k=0;const go=n=>{k=(n+sl.length)%sl.length;sl.forEach((e,i)=>e.classList.toggle('on',i===k));ds.forEach((e,i)=>e.classList.toggle('on',i===k))};
+ ds.forEach((d,i)=>d.onclick=()=>{go(i);clearInterval(ht);ht=setInterval(()=>go(k+1),6000)});
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches) ht=setInterval(()=>go(k+1),6000);
+}
+/* header height sync */
+const hd=$('#hd');
+const syncH=()=>{document.documentElement.style.setProperty('--hdh',hd.offsetHeight+'px')};
+new ResizeObserver(syncH).observe(hd);
+/* drawer */
+const drawer=$('#drawer'),mbtn=$('#mbtn');
+function closeDrawer(){drawer.classList.remove('open');mbtn.setAttribute('aria-expanded','false');$('#mic').setAttribute('d','M4 7h16M4 12h16M4 17h16')}
+mbtn.addEventListener('click',()=>{const o=!drawer.classList.contains('open');drawer.classList.toggle('open',o);mbtn.setAttribute('aria-expanded',o);$('#mic').setAttribute('d',o?'M6 6l12 12M18 6L6 18':'M4 7h16M4 12h16M4 17h16')});
+drawer.addEventListener('click',e=>{if(e.target.closest('a'))closeDrawer()});
+document.addEventListener('click',e=>{if(drawer.classList.contains('open')&&!e.target.closest('#drawer,#mbtn'))closeDrawer()});
+$('#lang').addEventListener('click',()=>{lang=lang==='ja'?'en':'ja';try{localStorage.setItem('sd-lang',lang)}catch(e){}shell();route(true)});
+
+/* ---------- card modal ---------- */
+const ov=$('#ov'),sheet=$('#sheet'),scrim=$('#scrim'),media=$('#media'),mimg=$('#mimg'),sbody=$('#sbody'),cnt=$('#cnt');
+let col=null,idx=0,y0=0,lastFocus=null,busy=false;
+function fill(){
+ const it=COL[col][idx];
+ const title=t(it.title||it.name);
+ media.className='media'+(it.img?'':' bare')+(it.fit?' fit':'');
+ if(it.img){mimg.src=`img/${it.img}.webp`;mimg.alt=title}else mimg.removeAttribute('src');
+ cnt.textContent=`${idx+1} / ${COL[col].length}`;
+ let h='';
+ if(col==='svc') h=`<span class="tag">${t(it.tag)}</span><h2 id="stitle">${title}</h2><p style="font-weight:500">${t(it.lead)}</p>${t(it.body).map(p=>`<p>${p}</p>`).join('')}${it.chips?`<div class="chips">${t(it.chips).map(c=>`<span style="background:var(--mist)">${c}</span>`).join('')}</div>`:''}<div class="acts"><a class="cta" href="#${it.id}" data-go>${t(UI.more)} ›</a><a class="cta ghost" href="${telHref()}">${ic('phone')}${t(UI.call)}</a></div>`;
+ else if(col==='staff') h=`<span class="tag">${t(it.role)}</span><h2 id="stitle">${title}</h2>${lang==='ja'?`<p style="color:var(--sub);margin-top:-4px">${it.en}</p>`:''}${t(it.p).map(p=>`<p>${p}</p>`).join('')}<div class="acts"><a class="cta ghost" href="#staff" data-go>${t(UI.all)} ›</a></div>`;
+ else h=`<h2 id="stitle">${title}</h2><p>${t(it.p)}</p><div class="acts"><a class="cta ghost" href="#tour" data-go>${lang==='en'?'Full tour':'院内ツアーを見る'} ›</a></div>`;
+ sbody.innerHTML=h+`<p class="hint">${t(UI.hint)}</p>`;
+ sbody.scrollTop=0;
+}
+const cardEl=()=>app.querySelector(`.card[data-col="${col}"][data-i="${idx}"]`);
+function flipFrom(el){
+ const r=el.getBoundingClientRect(),s=sheet.getBoundingClientRect();
+ const inView=r.bottom>0&&r.top<innerHeight;
+ if(!inView) return 'translateY(40px) scale(.92)';
+ return `translate(${r.left+r.width/2-(s.left+s.width/2)}px,${r.top+r.height/2-(s.top+s.height/2)}px) scale(${r.width/s.width},${r.height/s.height})`;
+}
+function lock(){y0=scrollY;document.body.style.top=-y0+'px';document.body.classList.add('lock')}
+function unlock(){document.body.classList.remove('lock');document.body.style.top='';window.scrollTo({top:y0,behavior:'instant'})}
+function open(c,i,el){
+ if(busy) return; busy=true;
+ col=c;idx=i;lastFocus=el;fill();lock();
+ ov.hidden=false;
+ sheet.style.transition='none';sheet.style.opacity='0.6';sheet.style.transform=flipFrom(el);sheet.style.borderRadius='18px';
+ sheet.getBoundingClientRect();
+ requestAnimationFrame(()=>{ov.classList.add('show');sheet.style.transition='transform .5s cubic-bezier(.2,.85,.25,1),opacity .3s ease';sheet.style.transform='none';sheet.style.opacity='1';
+  setTimeout(()=>{busy=false;$('#x').focus({preventScroll:true})},420)});
+}
+function close(){
+ if(ov.hidden||busy) return; busy=true;
+ const el=cardEl();
+ ov.classList.remove('show');
+ sheet.style.transition='transform .42s cubic-bezier(.4,0,.2,1),opacity .42s ease';
+ sheet.style.transform=el?flipFrom(el):'scale(.9)';sheet.style.opacity='0';
+ scrim.style.opacity='';
+ setTimeout(()=>{ov.hidden=true;sheet.style.transition='none';sheet.style.transform='';sheet.style.opacity='';unlock();busy=false;(el||lastFocus)?.focus?.({preventScroll:true})},400);
+}
+function go(d,fromX){
+ if(busy) return; busy=true;
+ const n=COL[col].length;idx=(idx+d+n)%n;
+ const w=Math.min(sheet.offsetWidth,innerWidth);
+ sheet.style.transition='transform .2s ease-in,opacity .2s ease-in';
+ sheet.style.transform=`translateX(${-d*w*.35}px)`;sheet.style.opacity='0';
+ setTimeout(()=>{fill();sheet.style.transition='none';sheet.style.transform=`translateX(${d*w*.35}px)`;sheet.getBoundingClientRect();
+  sheet.style.transition='transform .34s cubic-bezier(.2,.85,.25,1),opacity .25s ease';sheet.style.transform='none';sheet.style.opacity='1';setTimeout(()=>busy=false,320)},190);
+}
+app.addEventListener('click',e=>{
+ const c=e.target.closest('.card[data-col]');if(!c) return;
+ e.preventDefault();open(c.dataset.col,+c.dataset.i,c);
+});
+$('#x').addEventListener('click',close);
+$('#prev').addEventListener('click',()=>go(-1));
+$('#next').addEventListener('click',()=>go(1));
+ov.addEventListener('click',e=>{if(e.target===ov||e.target===scrim)close()});
+sbody.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();const h=a.getAttribute('href');ov.hidden=true;ov.classList.remove('show');sheet.style.transform='';sheet.style.opacity='';document.body.classList.remove('lock');document.body.style.top='';busy=false;if(location.hash===h)route(true);else location.hash=h});
+document.addEventListener('keydown',e=>{
+ if(ov.hidden){if(e.key==='Escape')closeDrawer();return}
+ if(e.key==='Escape'){e.preventDefault();close()}
+ else if(e.key==='ArrowRight'){e.preventDefault();go(1)}
+ else if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}
+ else if(e.key==='Tab'){const f=[...ov.querySelectorAll('button:not([hidden]),a[href]')].filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+/* touch: horizontal swipe = switch, downward swipe (at top) = close, else native scroll */
+let sx=0,sy=0,mode=null,top0=0,dxL=0,dyL=0;
+sheet.addEventListener('touchstart',e=>{if(busy)return;const p=e.touches[0];sx=p.clientX;sy=p.clientY;mode=null;dxL=dyL=0;top0=sbody.scrollTop;sheet.style.transition='none'},{passive:true});
+sheet.addEventListener('touchmove',e=>{
+ if(busy||e.touches.length>1)return;const p=e.touches[0],dx=p.clientX-sx,dy=p.clientY-sy;
+ if(!mode){if(Math.abs(dx)<8&&Math.abs(dy)<8)return;
+  if(Math.abs(dx)>Math.abs(dy)*1.15)mode='x';
+  else if(dy>0&&(top0<=0||!sbody.contains(e.target)))mode='y';
+  else mode='s';}
+ if(mode==='x'){e.preventDefault();dxL=dx;sheet.style.transform=`translateX(${dx}px) rotate(${dx/60}deg)`}
+ else if(mode==='y'){if(sbody.contains(e.target)&&sbody.scrollTop>0){mode='s';return}e.preventDefault();dyL=Math.max(0,dy);sheet.style.transform=`translateY(${dyL}px) scale(${1-Math.min(dyL,500)/2500})`;scrim.style.opacity=String(1-Math.min(dyL/600,.6))}
+},{passive:false});
+sheet.addEventListener('touchend',()=>{
+ if(mode==='x'){if(Math.abs(dxL)>70){sheet.style.transition='none';go(dxL<0?1:-1)}else{sheet.style.transition='transform .3s cubic-bezier(.2,.85,.25,1)';sheet.style.transform='none'}}
+ else if(mode==='y'){if(dyL>110){close()}else{sheet.style.transition='transform .3s cubic-bezier(.2,.85,.25,1)';sheet.style.transform='none';scrim.style.opacity=''}}
+ mode=null;
+});
+sheet.addEventListener('touchcancel',()=>{sheet.style.transition='transform .3s';sheet.style.transform='none';scrim.style.opacity='';mode=null});
+
+/* in-page anchors keep fixed header offset; hash routing */
+addEventListener('hashchange',()=>route());
+shell();route(true);
+}
+</script>
+</body>
+</html>
